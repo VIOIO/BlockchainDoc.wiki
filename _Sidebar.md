@@ -5,7 +5,7 @@
 * [Managing Accounts](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 
 ### Interface Documentation
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [Management API](https://github.com/onevcat/Kingfisher/wiki/FAQ)
 
 ### Issues
 * [FAQ](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
