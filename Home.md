@@ -1,6 +1,5 @@
 Main entry points:
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-https://github.com/VIOIO/BlockchainDoc/wiki/_new
+* [Installation Instructions](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Building Ethereum](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [Developer/Management API](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [FAQ](http://onevcat.github.io/Kingfisher/)
