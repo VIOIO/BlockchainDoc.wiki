@@ -8,7 +8,7 @@
 * [Management API](https://github.com/VIOIO/BlockchainDoc/wiki/Management-APIs)
 
 ### Issues
-* [FAQ](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [FAQ](https://github.com/VIOIO/BlockchainDoc/wiki/FAQ)
 
 ### Developers
 * [Mobile Clients](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
