@@ -2,3 +2,4 @@ Follow the appropriate link below to find installation instructions for your pla
 * [Installing Atom](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [Install Solidity](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * [Install Truffle](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [ethereumjs-testrpc](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
