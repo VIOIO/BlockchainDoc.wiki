@@ -11,4 +11,4 @@
 * [FAQ](https://github.com/VIOIO/BlockchainDoc/wiki/FAQ)
 
 ### Developers
-* [Mobile Clients](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Mobile Clients](https://github.com/VIOIO/BlockchainDoc/wiki/Mobile-Clients)
