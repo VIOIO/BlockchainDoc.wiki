@@ -5,7 +5,7 @@
 * [Managing Accounts](https://github.com/VIOIO/BlockchainDoc/wiki/Managing-Accounts)
 
 ### Interface Documentation
-* [Management API](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [Management API](https://github.com/VIOIO/BlockchainDoc/wiki/Management-APIs)
 
 ### Issues
 * [FAQ](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
