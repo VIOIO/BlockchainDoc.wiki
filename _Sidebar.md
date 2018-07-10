@@ -2,7 +2,7 @@
 * [Install and build](https://github.com/VIOIO/BlockchainDoc/wiki)
 * [Installing vioio](https://github.com/VIOIO/BlockchainDoc/wiki/Installing-vioio)
 ### Usage
-* [Managing Accounts](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [Managing Accounts](https://github.com/VIOIO/BlockchainDoc/wiki/Managing-Accounts)
 
 ### Interface Documentation
 * [Management API](https://github.com/onevcat/Kingfisher/wiki/FAQ)
