@@ -10,13 +10,14 @@ Installed
 Make File
 
      mkdir SampleHelloWord
-     cd myproject
+     cd SampleHelloWord
 
 Initialization
 
      truffle init
 
-     you have already seen these file
+you have already seen these file
+
      app/
      contract/
      migrations/
