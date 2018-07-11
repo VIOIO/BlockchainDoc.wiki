@@ -9,11 +9,12 @@ Installed
      sudo apt-get update
      sudo apt-get install atom
 
-Remove:
+ Remove
 
- sudo apt-get remove atom
+      sudo apt-get remove atom
       sudo add-apt-repository --remove ppa:webupd8team/atom
       sudo apt-get autoremove
+
 
 ## DEB
 Installed
