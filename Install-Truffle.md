@@ -8,7 +8,7 @@ Installed
      npm install -g truffle
      truffle version
 
-Installed
+Uninstall
 
      npm uninstall truffle
 
