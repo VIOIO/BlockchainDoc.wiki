@@ -10,5 +10,5 @@ Installed
 
 Address
 * [plugins](https://atom.io/packages/linter-solidity)
-* [github](https://github.com/Latrasis/linter-solidity)
+* [source](https://github.com/Latrasis/linter-solidity)
 
