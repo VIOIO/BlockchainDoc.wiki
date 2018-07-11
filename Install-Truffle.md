@@ -21,7 +21,7 @@ Initialization
 
      truffle init
 
-you have already seen these file
+You have already seen these file
 
      app/
      contract/
