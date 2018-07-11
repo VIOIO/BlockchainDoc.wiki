@@ -3,10 +3,15 @@
  PPA
 <table><tr><td bgcolor=#808080>
 <br>
- sudo add-apt-repository ppa:webupd8team/atom  
+ sudo add-apt-repository ppa:webupd8team/atom
+ </br>
+ <br>
  sudo apt-get update  
- sudo apt-get install atom 
+ </br>
+ <br>
+ sudo apt-get install atom
 </br>
+
 <br>
  sudo apt-get remove atom
 </br>
