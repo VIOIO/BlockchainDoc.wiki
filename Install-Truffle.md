@@ -7,6 +7,10 @@ Installed
 
      npm install -g truffle
 
+Installed
+
+     npm uninstall truffle
+
 Make File
 
      mkdir SampleHelloWord
