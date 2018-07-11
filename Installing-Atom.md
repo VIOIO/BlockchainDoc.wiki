@@ -2,11 +2,11 @@
 
  PPA
 <table><tr><td bgcolor=#808080>
-
+<br>
  sudo add-apt-repository ppa:webupd8team/atom  
  sudo apt-get update  
  sudo apt-get install atom 
-
+</br>
 <br>
  sudo apt-get remove atom
 </br>
@@ -14,7 +14,7 @@
  sudo add-apt-repository --remove ppa:webupd8team/atom
 </br>
 <br>
-sudo apt-get autoremove
+ sudo apt-get autoremove
 </br>
 </td></tr></table>
 
