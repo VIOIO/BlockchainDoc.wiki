@@ -1,7 +1,7 @@
 Deploy
 
 
-## First Step
+## First Steps
 truffle
 
      1. mkdir SampleHelloWord
@@ -9,7 +9,7 @@ truffle
 
      2. truffle init
 
-##Second steps
+## Second Steps
 atom
 
      1.open the atom
