@@ -28,6 +28,8 @@ Uninstall
      sudo npm uninstall npm -g
      sudo apt-get remove nodejs
 
-
+Referenced
+ * [download_tar](https://npm.taobao.org/mirrors/node/v10.5.0/)
+ * [nodejs](http://nodejs.cn/download/)
 
 
