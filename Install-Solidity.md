@@ -8,7 +8,7 @@ Installed
      apm install linter #(if you don't have AtomLinter/Linter installed).
      apm install linter-solidity
 
-Address
+Referenced
 * [plugins](https://atom.io/packages/linter-solidity)
 * [source](https://github.com/Latrasis/linter-solidity)
 
