@@ -2,24 +2,13 @@
 
 
 
-##  Truffle
+##  Solidity Linter for Atom
 Installed
 
-     npm install -g truffle
+     apm install linter #(if you don't have AtomLinter/Linter installed).
+     apm install linter-solidity
 
-Make File
-
-     mkdir SampleHelloWord
-     cd myproject
-
-Initialization
-
-     truffle init
-
-     you have already seen these file
-     app/
-     contract/
-     migrations/
-     test/
-     truffle.js
+Address
+* [plugins](https://atom.io/packages/linter-solidity)
+* [source](https://github.com/Latrasis/linter-solidity)
 

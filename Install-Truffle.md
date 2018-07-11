@@ -1,1 +1,25 @@
-Install Truffle
+ Installation Instructions for Linux/Unix
+
+
+
+##  Truffle
+Installed
+
+     npm install -g truffle
+
+Make File
+
+     mkdir SampleHelloWord
+     cd myproject
+
+Initialization
+
+     truffle init
+
+     you have already seen these file
+     app/
+     contract/
+     migrations/
+     test/
+     truffle.js
+
