@@ -2,7 +2,7 @@
 
 
 
-##  linter-solidity
+##  Solidity Linter for Atom
 Installed
 
      apm install linter #(if you don't have AtomLinter/Linter installed).
