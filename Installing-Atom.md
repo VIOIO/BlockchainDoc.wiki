@@ -2,9 +2,7 @@
 
  PPA
 <table><tr><td bgcolor=#808080>
-<br>
  sudo add-apt-repository ppa:webupd8team/atom
- </br>
  <br>
  sudo apt-get update  
  </br>
