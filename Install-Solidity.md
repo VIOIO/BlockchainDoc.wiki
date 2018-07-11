@@ -22,3 +22,4 @@ Initialization
      migrations/
      test/
      truffle.js
+
