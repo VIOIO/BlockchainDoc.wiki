@@ -11,7 +11,9 @@
  <br>
  sudo apt-get install atom
 </br>
+<br>
 
+</br>
 <br>
  sudo apt-get remove atom
 </br>
