@@ -27,6 +27,6 @@ Uninstall
      dpkg --list
      sudo apt-get --purge remove atom
 
-
-
+Referenced
+* [atom](https://atom.io/)
 
