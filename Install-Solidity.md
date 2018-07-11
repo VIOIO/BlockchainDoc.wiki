@@ -9,6 +9,6 @@ Installed
      apm install linter-solidity
 
 Address
-* [linter-solidity](https://atom.io/packages/linter-solidity)
+* [plugins](https://atom.io/packages/linter-solidity)
 * [github](https://github.com/Latrasis/linter-solidity)
 
