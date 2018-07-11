@@ -5,7 +5,7 @@
 ##  linter-solidity
 Installed
 
-     apm install linter
+     apm install linter #(if you don't have AtomLinter/Linter installed).
      apm install linter-solidity
 
 Address
