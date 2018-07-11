@@ -9,7 +9,7 @@ Installed
      sudo apt-get update
      sudo apt-get install atom
 
- Remove
+Remove
 
      sudo apt-get remove atom
      sudo add-apt-repository --remove ppa:webupd8team/atom
@@ -21,6 +21,11 @@ Installed
 
      wget https://github.com/atom/atom/releases/download/v1.7.4/atom-amd64.deb
      sudo dpkg -i atom-amd64.deb
+
+Remove
+
+     dpkg --list
+     sudo apt-get --purge remove atom
 
 
 
