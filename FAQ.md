@@ -1,6 +1,7 @@
 ## apm install error
- gyp info it worked if it ends with ok
+ Q:gyp info it worked if it ends with ok
 
+       A~~~
        cd ~/.atom/packages
        try again~~
 
