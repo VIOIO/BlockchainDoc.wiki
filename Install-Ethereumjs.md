@@ -2,30 +2,18 @@
 
 
 
-##  Truffle
+##  ethereumjs
 Installed
 
-     npm install -g truffle
-     truffle version
+     sudo npm install -g ethereumjs-testrpc
 
 Uninstall
 
-     npm uninstall truffle
+     npm uninstall  -g ethereumjs-testrpc
 
-Make File
+Using Ethereumjs
+Command Line
 
-     mkdir SampleHelloWord
-     cd SampleHelloWord
+     testrpc
 
-Initialization
-
-     truffle init
-
-You have already seen these file
-
-     app/
-     contract/
-     migrations/
-     test/
-     truffle.js
 
